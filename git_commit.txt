@@ -1,0 +1,9 @@
+error: pathspec 'Initial' did not match any file(s) known to git
+error: pathspec 'commit:' did not match any file(s) known to git
+error: pathspec 'Stock-quality' did not match any file(s) known to git
+error: pathspec 'icon' did not match any file(s) known to git
+error: pathspec 'vectorization' did not match any file(s) known to git
+error: pathspec 'pipeline' did not match any file(s) known to git
+error: pathspec 'with' did not match any file(s) known to git
+error: pathspec 'AI' did not match any file(s) known to git
+error: pathspec 'assist\ ' did not match any file(s) known to git

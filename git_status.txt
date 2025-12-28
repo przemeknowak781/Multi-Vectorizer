@@ -1,0 +1,62 @@
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   .gitignore
+	new file:   CONTRIBUTING.md
+	new file:   LICENSE
+	new file:   README.md
+	new file:   agents-new.md
+	new file:   agents.md
+	new file:   ai-assist.md
+	new file:   app.py
+	new file:   app_v2.py
+	new file:   core_logic.py
+	new file:   debug_ollama.py
+	new file:   diagnose_v2.py
+	new file:   docs/ARCHITECTURE.md
+	new file:   gui.py
+	new file:   icongenerator/__init__.py
+	new file:   icongenerator/ai_engine.py
+	new file:   icongenerator/core_processor.py
+	new file:   icongenerator/orchestrator.py
+	new file:   icongenerator/pipeline/__init__.py
+	new file:   icongenerator/pipeline/candidate_generator.py
+	new file:   icongenerator/pipeline/retry_agent.py
+	new file:   icongenerator/pipeline/stock_pipeline.py
+	new file:   icongenerator/postprocessing/__init__.py
+	new file:   icongenerator/postprocessing/geometry_processor.py
+	new file:   icongenerator/postprocessing/svgo_optimizer.py
+	new file:   icongenerator/preprocessing/__init__.py
+	new file:   icongenerator/preprocessing/denoiser.py
+	new file:   icongenerator/preprocessing/enhanced_filters.py
+	new file:   icongenerator/preprocessing/image_loader.py
+	new file:   icongenerator/preprocessing/quantizer.py
+	new file:   icongenerator/preprocessing/upscaler.py
+	new file:   icongenerator/quality/__init__.py
+	new file:   icongenerator/quality/complexity.py
+	new file:   icongenerator/quality/qa_gate.py
+	new file:   icongenerator/quality/similarity.py
+	new file:   icongenerator/vectorization/__init__.py
+	new file:   icongenerator/vectorization/potrace_wrapper.py
+	new file:   icongenerator/vectorization/router.py
+	new file:   icongenerator/vectorization/vtracer_wrapper.py
+	new file:   improvements-new.md
+	new file:   improvements.md
+	new file:   main.py
+	new file:   new idea.md
+	new file:   output.svg
+	new file:   purp.png
+	new file:   pyproject.toml
+	new file:   run_app.bat
+	new file:   run_app_v2.bat
+	new file:   run_gui.bat
+	new file:   tests/test_pipeline.py
+	new file:   todo.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	git_status.txt
+
